@@ -5,7 +5,7 @@
 Summary:	Drivers for communication with Garmin GPS devices
 Name:		garmindev
 Version:	0.3.4
-Release:	2
+Release:	3
 Group:		System/Libraries
 License:	GPLv2+
 URL:		https://www.qlandkarte.org
